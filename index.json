@@ -1,0 +1,63 @@
+{
+    "format": 1,
+    "updatedAt": "2026-12-05T21:24:49.631473500Z",
+    "modules": [
+        {
+            "id": "javtiful",
+            "name": "Javtiful",
+            "site": "javtiful.com",
+            "author": "CodeJ",
+            "description": "Fichas, reproductor propio, ranking del mes e historias de Javtiful.",
+            "version": "1.0.0",
+            "versionCode": 1,
+            "api": 1,
+            "url": "https://raw.githubusercontent.com/LicJuanRv19/codej-modules/main/dist/javtiful-1.0.0.cjm",
+            "sha256": "cf6a8e0310615ae3e2a087167cc1814ac6b084222f21a9d1ef901137b4f94ccd",
+            "size": 189848,
+            "sig": "MEUCIFm0t5IC/QPBIu0OVOUygOs8FqR1n/XAEX0JIw+oFqxlAiEA8Q4O+o1JizbbSdqdAERhKVpgXj3PIQQkuxmNWvOhGPU=",
+            "priority": 10,
+            "color": "#E91E63",
+            "icon": null,
+            "critical": false,
+            "changelog": "Primera versión como módulo."
+        },
+        {
+            "id": "missav",
+            "name": "MissAV",
+            "site": "missav.ws",
+            "author": "CodeJ",
+            "description": "Fichas y vídeo HLS de MissAV.",
+            "version": "1.0.0",
+            "versionCode": 1,
+            "api": 1,
+            "url": "https://raw.githubusercontent.com/LicJuanRv19/codej-modules/main/dist/missav-1.0.0.cjm",
+            "sha256": "097a2c37408a3f8407740030a0dc3d413307a41ecafb0fc333a30e5dc5470892",
+            "size": 153016,
+            "sig": "MEQCICR/TocB05ilzpq+EdjqwhUVXwXlfR82/m8LvLQ87ZMgAiBXhluG7SkD5QPDHzBsElowuz5RrMXftP3r1GobvL698Q==",
+            "priority": 20,
+            "color": "#FF7043",
+            "icon": null,
+            "critical": false,
+            "changelog": "Primera versión como módulo."
+        },
+        {
+            "id": "av123",
+            "name": "123AV",
+            "site": "123av.com",
+            "author": "CodeJ",
+            "description": "Fichas, reproductor propio y reproductor web de 123AV.",
+            "version": "1.0.0",
+            "versionCode": 1,
+            "api": 1,
+            "url": "https://raw.githubusercontent.com/LicJuanRv19/codej-modules/main/dist/av123-1.0.0.cjm",
+            "sha256": "549c1a29b4686ee761333e3f032fa6593ba83089e80752e178fc30463952a43b",
+            "size": 186044,
+            "sig": "MEUCIBKBS7q+9pStY5bAgFoFC+292vZCjRw5TA2uIBLdSA9aAiEAmbwUNP4dgVEAC64Q49vECS0XNEYNHTUDkNhT7PV7+qw=",
+            "priority": 30,
+            "color": "#7C4DFF",
+            "icon": null,
+            "critical": false,
+            "changelog": "Primera versión como módulo."
+        }
+    ]
+}
