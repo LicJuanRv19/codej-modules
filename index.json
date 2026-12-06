@@ -1,6 +1,6 @@
 {
     "format": 1,
-    "updatedAt": "2026-12-05T23:05:57.431097300Z",
+    "updatedAt": "2026-12-06T01:44:27.154681900Z",
     "modules": [
         {
             "id": "javtiful",
@@ -58,6 +58,25 @@
             "icon": "https://raw.githubusercontent.com/LicJuanRv19/codej-modules/main/icons/av123.png",
             "critical": false,
             "changelog": "Icono del sitio en el gestor de módulos."
+        },
+        {
+            "id": "javmit",
+            "name": "JAVMIT",
+            "site": "javmit.com",
+            "author": "CodeJ",
+            "description": "Fichas, sugerencias y vídeo HLS de JAVMIT (incluida la versión sin censura).",
+            "version": "1.0.0",
+            "versionCode": 1,
+            "api": 1,
+            "url": "https://raw.githubusercontent.com/LicJuanRv19/codej-modules/main/dist/javmit-1.0.0.cjm",
+            "sha256": "59af6430bc134fab42a6d3bb8596c077794e87368c435e4443fa25d3dfab26d5",
+            "size": 168914,
+            "sig": "MEYCIQC50+08OOuolmPP8ECmQhxYfe+5eCBGDpx4SprsvO9KEwIhAJrHOaL0n0uHIGHeEITePV/6dmE2P7PB7n1wMnsJjJ/J",
+            "priority": 40,
+            "color": "#FF003C",
+            "icon": "https://raw.githubusercontent.com/LicJuanRv19/codej-modules/main/icons/javmit.png",
+            "critical": false,
+            "changelog": "Primera versión."
         }
     ]
 }
