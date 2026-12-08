@@ -1,6 +1,6 @@
 {
     "format": 1,
-    "updatedAt": "2026-12-06T01:44:27.154681900Z",
+    "updatedAt": "2026-12-08T13:47:35.453682400Z",
     "modules": [
         {
             "id": "javtiful",
@@ -75,6 +75,25 @@
             "priority": 40,
             "color": "#FF003C",
             "icon": "https://raw.githubusercontent.com/LicJuanRv19/codej-modules/main/icons/javmit.png",
+            "critical": false,
+            "changelog": "Primera versión."
+        },
+        {
+            "id": "javhdnow",
+            "name": "JavHDNow",
+            "site": "javhdnow.net",
+            "author": "CodeJ",
+            "description": "Fichas, idols, sugerencias y vídeo HLS de JavHDNow.",
+            "version": "1.0.0",
+            "versionCode": 1,
+            "api": 1,
+            "url": "https://raw.githubusercontent.com/LicJuanRv19/codej-modules/main/dist/javhdnow-1.0.0.cjm",
+            "sha256": "f72829d350a6cb6317fb37f321b021a1b9e039df61ebd00b8dffff6bbfd72d7d",
+            "size": 193221,
+            "sig": "MEUCID28f8s89FvzB93KiYTPBLiJbwCr4tPNPQy6SjYBXz22AiEAmGjEw3hUz09NE+y5k8fvCM93hZOgJ4HXr6mLOZmeB4Y=",
+            "priority": 50,
+            "color": "#E11D48",
+            "icon": "https://raw.githubusercontent.com/LicJuanRv19/codej-modules/main/icons/javhdnow.png",
             "critical": false,
             "changelog": "Primera versión."
         }
