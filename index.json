@@ -1,6 +1,6 @@
 {
     "format": 1,
-    "updatedAt": "2026-12-08T13:53:36.447037Z",
+    "updatedAt": "2026-12-11T16:09:46.652301900Z",
     "modules": [
         {
             "id": "javtiful",
@@ -8,18 +8,18 @@
             "site": "javtiful.com",
             "author": "CodeJ",
             "description": "Fichas, reproductor propio, ranking del mes e historias de Javtiful.",
-            "version": "1.0.2",
-            "versionCode": 3,
+            "version": "1.0.3",
+            "versionCode": 4,
             "api": 1,
-            "url": "https://raw.githubusercontent.com/LicJuanRv19/codej-modules/main/dist/javtiful-1.0.2.cjm",
-            "sha256": "3da5b02977e70faa048129f855694b59f78feb0691bc2c74e8863a4e092ec69a",
-            "size": 198447,
-            "sig": "MEYCIQCO4FOi848wf6O/VnmfHHXUBr3Vgrqrs2BAqH9reV+q4AIhAOzbSJfF/1WVc4ZEyZJwdi0ZZ5GSsAJ4zGDFI+IJ5Po+",
+            "url": "https://raw.githubusercontent.com/LicJuanRv19/codej-modules/main/dist/javtiful-1.0.3.cjm",
+            "sha256": "a2754826beeacf626122dea023f3a97cd35c387e79032e4969dcb8a6e5206162",
+            "size": 198455,
+            "sig": "MEUCIQC1CXEDfZi+dUK1KhlSn7KbW8waqJcYtcPClVE15xj4JwIgKlCkACteLxgFnUIC5X3KK04jXezboO/1NvRCt66Dn7U=",
             "priority": 10,
             "color": "#E91E63",
             "icon": "https://raw.githubusercontent.com/LicJuanRv19/codej-modules/main/icons/javtiful.png",
             "critical": false,
-            "changelog": "Reconoce códigos con número delante (300MIUM-1452) y la versión sin censura (…-UNCENSORED)."
+            "changelog": "Vuelve a usar el reproductor propio: Javtiful cambió de nuevo la configuración del reproductor."
         },
         {
             "id": "missav",
